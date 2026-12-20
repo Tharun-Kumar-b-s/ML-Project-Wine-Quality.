@@ -1,4 +1,4 @@
-# End-to-End-ML-Project-Wine-Quality
+# ML-Project-Wine-Quality
 
 # How to run?
 ### STEPS:
@@ -6,7 +6,7 @@
 Clone the repository
 
 ```bash
-https://github.com/entbappy/End-to-End-ML-Project-Wine-Quality.git
+https://github.com/Tharun-Kumar-b-s/ML-Project-Wine-Quality.
 ```
 ### STEP 01- Create a conda environment after opening the repository
 
@@ -48,7 +48,7 @@ pip install -r requirements.txt
 Clone the repository
 
 ```bash
-https://github.com/entbappy/End-to-End-Wine-Quality-Prediction
+https://github.com/Tharun-Kumar-b-s/ML-Project-Wine-Quality.
 ```
 ### STEP 01- Create a conda environment after opening the repository
 
